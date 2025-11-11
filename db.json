@@ -1,0 +1,28 @@
+{
+  "studentDetails": [
+    {
+      "id": "7d14",
+      "name": "amina",
+      "course": "bca",
+      "grade": "A"
+    },
+    {
+      "id": "f871",
+      "name": "BEEVI",
+      "course": "DS",
+      "grade": "O"
+    },
+    {
+      "id": "edb6",
+      "name": "lekshmi",
+      "course": "data science",
+      "grade": "A+"
+    },
+    {
+      "id": "4ed6",
+      "name": "kiran",
+      "course": "bba",
+      "grade": "d"
+    }
+  ]
+}
